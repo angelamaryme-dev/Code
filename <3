@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A Small Note</title>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      background: #f5efe6;
+      font-family: Georgia, serif;
+      padding: 20px;
+    }
+    .card {
+      max-width: 420px;
+      background: #fffdf9;
+      border: 1px solid #e6dccb;
+      border-radius: 16px;
+      padding: 28px;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+      color: #2b2623;
+      line-height: 1.65;
+    }
+    .tag {
+      font-size: 12px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #8c6d46;
+      margin: 0 0 8px;
+    }
+    h1 {
+      font-size: 24px;
+      margin: 0 0 14px;
+    }
+    .signoff {
+      margin-top: 20px;
+      font-style: italic;
+    }
+    .signoff span {
+      font-style: normal;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <p class="tag">For You</p>
+    <h1>Magandang araw, ma'am Opiniano :),</h1>
+    <p>
+Sa bawat pag-inog ng gabing madilim,
+Alaala mo’y ginto sa aking damdamin;
+Sa mga pagkukulang at maling gawin,
+Taos-pusong patawad ang hinihiling.
+
+Nang mabalitang ika’y dinala sa pagamutan,
+Lihim na panalangin ang pinaglaanan;
+Kahit may lamat pa ang ating samahan,
+Asahan mong narito’t di ka iiwan.
+
+Dahan-dahan nang pinapatahimik ang ngalan,
+Sumusunod nang tapat sa bawat tungkulin;
+Nangungulila sa ngiti mo’t samahan,
+Sana’y muling tanggapin nang buong taimtim.
+
+Malapit na ang bakasyong inaasam,
+Di pa tayo nagkakausap nang lubusan;
+Kahit sa pag-uwi salita’y di magkapalitan,
+Sapat nang payapa’t maayos ang samahan.
+  Nais kong ipabatid ang aking taos-pusong pagpapahalaga sa iyong presensya at sa bawat gabay na iyong ibinahagi sa akin. Kalakip nito ay ang aking buong-kababaang-loob na paghingi ng paumanhin sa mga naging pagkukulang at sa mga nagawang pag-endorso na marahil ay nakasakit o nakabigat sa iyong kalooban. Hindi ko ninais na maging sanhi ng anumang suliranin, kaya’t lubos akong nagsisisi sa anumang pagkakamaling nagawa ko sa ating pakikitungo.
+  Labis akong nag-alala nang mabalitaan kong ika’y isinugod sa pagamutan, at taimtim akong nanalangin para sa iyong agarang paggaling at kaligtasan. Bagama’t batid kong mayroon pa ring bahid ng tampuhan sa pagitan natin, nais kong malaman mong naririto pa rin ako at nakahandang umalalay sa iyo. Sa kasalukuyan, sinisikap kong sumunod nang tapat sa lahat ng alituntunin at pinapatahimik ang aking pangalan hangga’t maaari upang hindi na makadagdag pa sa iyong alalahanin. Subalit hindi ko maikakaila ang matinding pangungulila sa iyong maaliwalas na ngiti, sa iyong magaan na presensya, at sa ating dating pagiging magkatuwang—nawa’y dumating ang panahon na muli mo akong matanggap nang buong puso.
+  Nalulumbay man ako sa isiping nalalapit na ang ating pag-uwi para sa bakasyon ngayong Disyembre nang hindi pa tayo nagkakausap nang masinsinan at maayos, tinatanggap ko ito nang may malawak na pang-unawa. Kahit hindi tayo magkaroon ng pagkakataong makapag-usap sa panahon ng ating pagliban, sapat na para sa akin ang katiyakang maayos ang iyong kalagayan at payapa ang ating samahan. Mananatili akong umaasa at maghihintay sa tamang panahon kung kailan muling magiging magaan ang lahat sa pagitan nating dalawa.
+    </p>
+    <p class="signoff">Ingat palagi,<br /><span>— [Your Name]</span></p>
+  </div>
+</body>
+</html>
